@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Kuashal Kumawat — bug bounty hunter, web and API security researcher, SHIKARI builder" width="100%"/>
+<img src="assets/banner.svg" alt="Kuashal — bug bounty hunter, web and API security researcher, SHIKARI builder" width="100%"/>
 
 <img src="assets/typing.svg" alt="Hunting IDOR BOLA XSS SSRF SQLi SSTI and building SHIKARI evidence-first security CLI" width="92%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kuashal--kumawat-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kuashal-kumawat/)
 [![SHIKARI](https://img.shields.io/badge/featured-SHIKARI-0b1026?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/kuh4ff/shikari)
 [![npm](https://img.shields.io/npm/v/shikari-cli?style=for-the-badge&logo=npm&label=shikari-cli&color=cb3837)](https://www.npmjs.com/package/shikari-cli)
 [![Authorised only](https://img.shields.io/badge/testing-authorised--only-065f46?style=for-the-badge)](https://github.com/kuh4ff/shikari)
@@ -13,7 +12,7 @@
 
 ## `$ whoami`
 
-I am a **bug bounty hunter and web/API security researcher from India**. I test
+I am a **bug bounty hunter and web/API security researcher**. I test
 authorised targets manually, endpoint by endpoint, chase the **root cause**,
 and write reports a triager can replay without guessing — proof first, no
 inflated severity, no false positives dressed up as findings.
@@ -27,9 +26,8 @@ building   SHIKARI — terminal-first, evidence-first security testing CLI
 
 ## Verified results
 
-<img src="assets/stats.svg" alt="3 paid bug bounty reports totalling 82600 rupees, Com Olho rank 55, Google Bug Hunters rank 2639, SHIKARI 121 hunters and 152 tool catalog" width="100%"/>
+<img src="assets/stats.svg" alt="Com Olho rank 55, Google Bug Hunters rank 2639, HackerOne Ascendant, SHIKARI 121 hunters and 152 tool catalog" width="100%"/>
 
-- **3 paid reports — ₹82,600 gross** across authorised programs
 - **Com Olho Rank #55** (99.7 percentile) · **Google Bug Hunters #2639**
 - **HackerOne Ascendant** tier with valid findings
 
@@ -58,6 +56,22 @@ SHA-256 verification, hard scope guards, and a final report that accounts for
 **every** tool — ran, blocked, skipped with a reason, or degraded. If it did
 not prove it, it does not claim it.
 
+## Featured project — NEXUS Scanner Pro
+
+<div align="center">
+
+### [NEXUS Scanner Pro](https://github.com/kuh4ff/website-scanner) — web security scanner
+
+**Secret and misconfiguration pattern scanning · DOM XSS / CORS / SSRF /
+GraphQL checks · browser-side security analysis**
+
+</div>
+
+NEXUS Scanner Pro is my website security scanner for fast first-pass checks:
+exposed-secret patterns, common web misconfigurations and client-side risk
+signals, presented as a clean scan report a hunter can triage quickly.
+Authorised targets only.
+
 ## What I hunt
 
 | Surface | Bug classes I test deeply |
@@ -84,8 +98,8 @@ not prove it, it does not claim it.
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/kuashal-kumawat/
 - SHIKARI: https://github.com/kuh4ff/shikari · npm: `shikari-cli`
+- NEXUS Scanner Pro: https://github.com/kuh4ff/website-scanner
 
 <div align="center">
 
