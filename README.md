@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Kuashal — bug bounty hunter, web and API security researcher, SHIKARI builder" width="100%"/>
+<img src="assets/banner-v2.svg" alt="Kuashal — bug bounty hunter, web and API security researcher, SHIKARI builder" width="100%"/>
 
-<img src="assets/typing.svg" alt="Hunting IDOR BOLA XSS SSRF SQLi SSTI and building SHIKARI evidence-first security CLI" width="92%"/>
+<img src="assets/typing-v2.svg" alt="Hunting IDOR BOLA XSS SSRF SQLi SSTI and building SHIKARI evidence-first security CLI" width="92%"/>
 
 [![SHIKARI](https://img.shields.io/badge/featured-SHIKARI-0b1026?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/kuh4ff/shikari)
 [![npm](https://img.shields.io/npm/v/shikari-cli?style=for-the-badge&logo=npm&label=shikari-cli&color=cb3837)](https://www.npmjs.com/package/shikari-cli)
@@ -26,7 +26,7 @@ building   SHIKARI — terminal-first, evidence-first security testing CLI
 
 ## Verified results
 
-<img src="assets/stats.svg" alt="Com Olho rank 55, Google Bug Hunters rank 2639, HackerOne Ascendant, SHIKARI 121 hunters and 152 tool catalog" width="100%"/>
+<img src="assets/stats-v2.svg" alt="Com Olho rank 55, Google Bug Hunters rank 2639, HackerOne Ascendant, SHIKARI 121 hunters and 152 tool catalog" width="100%"/>
 
 - **Com Olho Rank #55** (99.7 percentile) · **Google Bug Hunters #2639**
 - **HackerOne Ascendant** tier with valid findings
